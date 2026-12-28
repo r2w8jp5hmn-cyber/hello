@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>이번 주 점심 메뉴 후보</title>
+<style>
+  :root {
+    --bg: #f5f7fa;
+    --card: #ffffff;
+    --text: #1f2933;
+    --muted: #5f6b7a;
+    --line: #e2e8ef;
+    --accent: #2f6fed;
+    --accent-soft: #e8f0fe;
+    --accent-text: #1b4bb8;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 40px 20px;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", "Segoe UI", sans-serif;
+    line-height: 1.6;
+  }
+  .wrap { max-width: 760px; margin: 0 auto; }
+  .card {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 28px 28px 22px;
+    box-shadow: 0 6px 20px rgba(16, 24, 40, 0.06);
+  }
+  h1 { font-size: 22px; margin: 0 0 6px; }
+  .period { color: var(--muted); font-size: 14px; margin: 0 0 22px; }
+  .table-wrap { overflow-x: auto; }
+  table { width: 100%; border-collapse: collapse; font-size: 15px; min-width: 420px; }
+  thead th {
+    text-align: left;
+    background: var(--accent-soft);
+    color: var(--accent-text);
+    font-weight: 700;
+    padding: 12px 14px;
+    border-bottom: 2px solid #c9dbf8;
+    white-space: nowrap;
+  }
+  tbody td { padding: 14px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  tbody tr:last-child td { border-bottom: none; }
+  tbody tr:hover { background: #f7faff; }
+  .day { font-weight: 700; white-space: nowrap; }
+  .menu { font-weight: 600; }
+  .note { margin: 18px 0 0; color: var(--muted); font-size: 13px; }
+  .sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    white-space: nowrap;
+    border: 0;
+  }
+  @media (max-width: 560px) {
+    body { padding: 20px 12px; }
+    .card { padding: 20px 16px 16px; }
+    h1 { font-size: 19px; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="card">
+    <h1>이번 주 점심 메뉴 후보</h1>
+    <p class="period">2026년 12월 21일 월요일 ~ 12월 27일 일요일</p>
+    <div class="table-wrap">
+      <table>
+        <caption class="sr-only">요일별 점심 메뉴 후보</caption>
+        <thead>
+          <tr>
+            <th scope="col">요일</th>
+            <th scope="col">메뉴</th>
+            <th scope="col">구성</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="day">월요일</td>
+            <td class="menu">제육덮밥</td>
+            <td>매콤한 제육볶음 + 계란후라이 + 된장국</td>
+          </tr>
+          <tr>
+            <td class="day">화요일</td>
+            <td class="menu">돈가스 정식</td>
+            <td>수제 돈가스 + 샐러드 + 우동</td>
+          </tr>
+          <tr>
+            <td class="day">수요일</td>
+            <td class="menu">순두부찌개</td>
+            <td>얼큰한 순두부찌개 + 계란말이 + 잡곡밥</td>
+          </tr>
+          <tr>
+            <td class="day">목요일</td>
+            <td class="menu">카레라이스</td>
+            <td>고기 카레 + 채소 샐러드</td>
+          </tr>
+          <tr>
+            <td class="day">금요일</td>
+            <td class="menu">참치 초밥 세트</td>
+            <td>초밥 + 미소시루</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="note">후보 5개를 월~금요일에 하나씩 배치했습니다. 주말은 비워 두었어요.</p>
+  </div>
+</div>
+</body>
+</html>
